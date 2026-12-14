@@ -1,0 +1,86 @@
+/* ==========================================================================
+   SubTrack — Obsidian Glass Design Tokens
+   1:1 Mapping to Android SubTrackColors & SubTrackTypography
+   Dark-Mode-Only
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* === Surfaces (SubTrackColors) === */
+  --color-canvas: #0B0D12;             /* SubTrackColors.Canvas */
+  --color-surface: #131722;            /* SubTrackColors.Surface */
+  --color-surface-elevated: #1C2230;   /* SubTrackColors.SurfaceElevated */
+  --color-surface-pressed: #242B3D;    /* SubTrackColors.SurfacePressed */
+  --color-primary-container: #312E81;  /* SubTrackDarkColorScheme.primaryContainer */
+
+  /* === Obsidian Glass Borders & Specular Highlights === */
+  --border-card: rgba(255, 255, 255, 0.09);            /* SubTrackColors.CardBorder (0x18FFFFFF) */
+  --border-card-hover: rgba(255, 255, 255, 0.18);
+  --border-specular-top: rgba(255, 255, 255, 0.16);    /* SubTrackColors.SpecularBorderTop (0x28FFFFFF) */
+  --border-specular-bottom: rgba(255, 255, 255, 0.04); /* SubTrackColors.SpecularBorderBottom (0x0AFFFFFF) */
+  --surface-glass: rgba(19, 23, 34, 0.72);
+  --surface-glass-strong: rgba(19, 23, 34, 0.88);
+  --surface-glass-card: linear-gradient(180deg, rgba(28, 34, 48, 0.65) 0%, rgba(19, 23, 34, 0.92) 100%);
+
+  /* === Brand & Semantic Accents === */
+  --color-indigo: #6366F1;             /* SubTrackColors.Indigo (Primary CTA, Monthly) */
+  --color-brand-violet: #8B5CF6;       /* SubTrackColors.BrandViolet (Quarterly, Gradient Mid) */
+  --color-violet: #A78BFA;             /* SubTrackColors.Violet */
+  --color-coral: #FF6B6B;              /* SubTrackColors.Coral (Secondary, Custom, Gradient End) */
+  --color-coral-dark: #E05252;         /* SubTrackColors.CoralDark (Coral Hover/Pressed) */
+  --color-cyan: #38BDF8;               /* SubTrackColors.Cyan (Yearly, Gradient Start) */
+  --color-mint: #22D3A6;               /* SubTrackColors.Mint (Weekly, Success, Checkmarks) */
+  --color-amber: #FBBF24;              /* SubTrackColors.Amber (Semi-Annual, Trial Warning) */
+  --color-danger: #FB7185;             /* SubTrackColors.Danger */
+  --color-pink: #F472B6;               /* SubTrackColors.Pink */
+
+  /* === Typography Colors === */
+  --text-primary: #F4F6FA;             /* SubTrackColors.TextPrimary */
+  --text-secondary: #8E97AD;           /* SubTrackColors.TextSecondary */
+  --text-muted: #596277;               /* SubTrackColors.TextMuted */
+
+  /* === Signature Gradients === */
+  --gradient-wordmark: linear-gradient(90deg, #38BDF8 0%, #8B5CF6 50%, #FF6B6B 100%);
+  --gradient-cta-primary: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  --gradient-premium-border: linear-gradient(135deg, rgba(56, 189, 248, 0.55) 0%, rgba(139, 92, 246, 0.6) 50%, rgba(255, 107, 107, 0.55) 100%);
+  --gradient-specular-edge: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+
+  /* === Elevation & Ambient Glows === */
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+  --shadow-glass-specular: inset 0 1px 0 var(--border-specular-top), inset 0 -1px 0 var(--border-specular-bottom);
+  --shadow-phone: 0 32px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.14);
+  --glow-indigo: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(11, 13, 18, 0) 70%);
+  --glow-coral: radial-gradient(circle, rgba(255, 107, 107, 0.16) 0%, rgba(11, 13, 18, 0) 70%);
+  --glow-cyan: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, rgba(11, 13, 18, 0) 70%);
+
+  /* === Radii === */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* === Typography === */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* === Layout & Spacing === */
+  --container-max: 1200px;
+  --legal-max: 760px;
+  --nav-height: 72px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+  --space-14: 112px;
+
+  /* === Motion === */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 240ms;
+  --duration-slow: 450ms;
+}
