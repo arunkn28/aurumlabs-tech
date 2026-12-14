@@ -538,3 +538,166 @@ footer {
   .reading-layout, .legal-summary-grid {display: block;}
   .legal-card h2 {break-after: avoid;}
 }
+
+/* Studio back-link & shared product extensions */
+.brand-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.studio-back {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 100px;
+  border: 1px solid var(--rule);
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+.studio-back:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+  background: rgba(33, 29, 41, 0.04);
+  text-decoration: none;
+}
+
+/* FamVault theme (Calm Secure sage-forest editorial palette) */
+body.theme-famvault {
+  --ink: #182623;
+  --muted: #4b5a56;
+  --violet: #2d6a4f;
+  --rule: #d0d7d2;
+}
+body.theme-famvault a:focus-visible,
+body.theme-famvault summary:focus-visible {
+  outline-color: #2d6a4f;
+}
+body.theme-famvault .btn:hover {
+  background: #2d6a4f;
+}
+body.theme-famvault .btn.light:hover {
+  background: #e4f1ea;
+  color: #182623;
+}
+body.theme-famvault .stage {
+  background:
+    repeating-radial-gradient(ellipse at 50% 100%, transparent 0 30px, #ffffff4d 31px 32px),
+    linear-gradient(160deg, #dff3e8 5%, #b9decb 58%, #f1e3c7);
+}
+body.theme-famvault .phone {
+  box-shadow: 12px 22px 30px #18262338;
+  background: #182623;
+}
+body.theme-famvault .phone img {
+  width: 146%;
+  left: -23%;
+  top: -42.5%;
+}
+body.theme-famvault .fv-badge {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 12px 26px rgba(24, 38, 35, 0.16);
+  backdrop-filter: blur(8px);
+}
+body.theme-famvault .fv-badge.one {
+  top: 22%;
+  left: 5%;
+  transform: rotate(-4deg);
+}
+body.theme-famvault .fv-badge.two {
+  right: 5%;
+  bottom: 16%;
+  transform: rotate(3deg);
+}
+body.theme-famvault .fv-badge-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #2d6a4f;
+  flex-shrink: 0;
+}
+body.theme-famvault .fv-badge-dot.amber {
+  background: #d99124;
+}
+body.theme-famvault .benefits span:before {
+  background: #2d6a4f;
+}
+body.theme-famvault .benefits span:nth-child(2):before {
+  background: #d99124;
+}
+body.theme-famvault .benefits span:nth-child(3):before {
+  background: #4e8098;
+}
+body.theme-famvault .benefits span:nth-child(4):before {
+  background: #7c62a8;
+}
+body.theme-famvault .gmail-art {
+  background-color: #dcebe3;
+  background-image: repeating-linear-gradient(0deg, transparent 0 26px, #2d6a4f16 27px 28px);
+}
+body.theme-famvault .gmail-art.warm {
+  background-color: #f3e8d6;
+  background-image: repeating-linear-gradient(0deg, transparent 0 26px, #8c6b2d18 27px 28px);
+}
+body.theme-famvault .fv-screen-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 439 / 860;
+  border: 5px solid #182623;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 14px 28px rgba(24, 38, 35, 0.24);
+  background: #f8f7f2;
+}
+body.theme-famvault .fv-screen-frame img {
+  position: absolute;
+  width: 146%;
+  max-width: none;
+  left: -23%;
+  top: -42.5%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+body.theme-famvault .gmail.reverse .gmail-copy {
+  order: -1;
+}
+body.theme-famvault .pricing {
+  background: #182623;
+  color: var(--paper);
+}
+body.theme-famvault .plan {
+  border-color: #3c544e;
+}
+body.theme-famvault .plan.plus {
+  background: #d9efe4;
+  color: #182623;
+  border-color: #d9efe4;
+}
+body.theme-famvault .legal-summary {
+  background: #e4f1ea;
+}
+@media (max-width: 720px) {
+  body.theme-famvault .gmail.reverse .gmail-copy {
+    order: 0;
+    grid-row: 1;
+  }
+  body.theme-famvault .fv-badge {
+    font-size: 11.5px;
+    padding: 8px 11px;
+  }
+}
+@media (max-width: 540px) {
+  .studio-back {
+    display: none;
+  }
+}
