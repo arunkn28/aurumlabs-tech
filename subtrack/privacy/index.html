@@ -3,19 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — SubTrack</title>
+  <title>Privacy Policy — SubTrack Subscription Tracker</title>
   <meta name="description" content="SubTrack Privacy Policy for Android. 100% offline-first Free tier, zero bank logins, no SMS access, zero ad trackers, and optional cloud backup.">
+  <link rel="canonical" href="https://aurumlabs.tech/subtrack/privacy/">
   <meta name="theme-color" content="#f7f5ed">
 
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aurumlabs.tech/subtrack/privacy/">
   <meta property="og:title" content="Privacy Policy — SubTrack">
   <meta property="og:description" content="Private by design: local subscription storage on Android, zero bank logins, no SMS access, and full account & data deletion rights.">
-  <meta property="og:image" content="../../assets/og-banner.png">
+  <meta property="og:image" content="https://aurumlabs.tech/assets/og-banner.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy Policy — SubTrack">
   <meta name="twitter:description" content="Private by design: 100% offline local storage on Android, zero bank logins, no ad trackers.">
-  <meta name="twitter:image" content="../../assets/og-banner.png">
+  <meta name="twitter:image" content="https://aurumlabs.tech/assets/og-banner.png">
 
   <link rel="icon" type="image/png" href="../../assets/subtrack_logo.png">
   <link rel="apple-touch-icon" href="../../assets/subtrack_logo.png">
@@ -76,7 +78,7 @@
         </div>
         <div class="legal-summary-item">
           <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 0 1 .006 1.414l-7.25 7.31a1 1 0 0 1-1.42 0l-3.75-3.78a1 1 0 1 1 1.42-1.408l3.04 3.066 6.54-6.596a1 1 0 0 1 1.414-.006z" clip-rule="evenodd"/></svg>
-          <span><strong>Optional Gmail Import:</strong> You choose a Google account and grant read-only Gmail access before a scan. SubTrack does not access your bank account or SMS messages.</span>
+          <span><strong>Optional Imports (Gmail &amp; Bank CSV):</strong> Gmail scans run on-device with read-only access you grant; Lifetime Premium bank transaction CSV uploads are parsed transiently on SubTrack servers and discarded after review. SubTrack never asks for bank logins or SMS access.</span>
         </div>
         <div class="legal-summary-item">
           <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 0 1 .006 1.414l-7.25 7.31a1 1 0 0 1-1.42 0l-3.75-3.78a1 1 0 1 1 1.42-1.408l3.04 3.066 6.54-6.596a1 1 0 0 1 1.414-.006z" clip-rule="evenodd"/></svg>
@@ -110,7 +112,7 @@
           </p>
           <ul>
             <li><strong>100% Offline-First Free Tier:</strong> On the Free plan, all subscriptions, categories, payment history, and reminder schedules are stored locally on your Android device.</li>
-            <li><strong>Manual Tracking:</strong> You can add and manage subscriptions completely offline without connecting Gmail.</li>
+            <li><strong>Manual Tracking:</strong> You can add and manage subscriptions completely offline without connecting Gmail or uploading bank transaction CSV files.</li>
             <li><strong>Zero Ads or Cross-App Trackers:</strong> SubTrack does not include advertising tools, behavioral profiling trackers, or data-broker integrations.</li>
           </ul>
         </section>
@@ -124,6 +126,7 @@
             <li><strong>Guest / Offline Mode (Zero Server Data):</strong> If you use SubTrack locally without creating an account, <strong>no personal data is transmitted to or stored on SubTrack servers</strong>.</li>
             <li><strong>Optional Account Creation:</strong> If you choose to create an account to enable cloud backup or restore Lifetime Premium across devices, we collect your <strong>email address</strong> and either a securely hashed password (for Email &amp; Password sign-up) or your verified <strong>Google account email</strong> (for Google Sign-In).</li>
             <li><strong>Gmail Import:</strong> If you opt in, SubTrack scans your chosen date range for English-language subscription emails, excluding Spam, Trash, and Sent. Your device processes the messages and holds the Gmail authorization tokens. You choose which subscription records to save. Email content and Gmail tokens stay on your device.</li>
+            <li><strong>Bank Transaction CSV Import (Lifetime Premium):</strong> If you choose to upload an exported bank or card transaction CSV file to detect recurring subscriptions, the file is transmitted securely over HTTPS to SubTrack’s servers strictly for transient parsing and recurring-charge detection. Raw CSV files and transaction rows are not permanently stored and are discarded after parsing and review. Only the subscription records you explicitly confirm and choose to save are added to your SubTrack list (and synced to the cloud only if you have Cloud Backup &amp; Sync enabled). SubTrack never requests bank login credentials or direct bank connections.</li>
             <li><strong>Optional Lifetime Premium Cloud Sync:</strong> When you sign in with Lifetime Premium and enable Cloud Backup &amp; Sync, SubTrack stores your subscription records (including those you select for import), custom categories, payment history, and reminder preferences so they can be restored and synced across your Android devices.</li>
             <li><strong>Google Play Purchase Verification:</strong> When you purchase or restore Lifetime Premium, we receive and store the Google Play purchase verification record solely to confirm your one-time upgrade. SubTrack never sees or stores your credit card, debit card, UPI ID, or billing address.</li>
           </ul>
@@ -137,6 +140,7 @@
           <ul>
             <li>Sign you into your optional SubTrack account and keep your session secure.</li>
             <li>Back up, restore, and synchronize your subscription list across your Android devices (Lifetime Premium).</li>
+            <li>Transiently parse bank transaction CSV files you upload (Lifetime Premium) to identify potential recurring subscriptions for your review.</li>
             <li>Verify and restore your one-time Lifetime Premium purchase through Google Play.</li>
             <li>Respond to support or data-deletion requests sent to <a href="mailto:support@aurumlabs.tech">support@aurumlabs.tech</a>.</li>
           </ul>
@@ -154,7 +158,7 @@
             <li><strong>Gmail:</strong> Import connects to Gmail only after you grant read-only access separately from Google Sign-In.</li>
             <li><strong>Google Sign-In:</strong> Used only if you opt to sign in with your Google account.</li>
             <li><strong>Google Play Billing:</strong> Processes all one-time Lifetime Premium purchases and restoration securely under Google’s Privacy Policy.</li>
-            <li><strong>Managed Cloud Infrastructure:</strong> Hosts SubTrack’s secure backend and database for optional user accounts, purchase status, and Lifetime Premium cloud-synced data.</li>
+            <li><strong>Managed Cloud Infrastructure:</strong> Hosts SubTrack’s secure backend and database for optional user accounts, purchase status, transient bank CSV parsing (Lifetime Premium), and Lifetime Premium cloud-synced data.</li>
           </ul>
         </section>
 
@@ -165,8 +169,9 @@
           </p>
           <ul>
             <li><strong>Notifications &amp; Exact Alarms:</strong> Used to deliver timely renewal and trial-ending reminders and to let you know when a Gmail import is ready for review.</li>
-            <li><strong>Internet Access:</strong> Used only when you optionally sign in, import from Gmail, sync Lifetime Premium cloud backups, load brand icons, or purchase/restore Lifetime Premium via Google Play.</li>
-            <li><strong>Explicitly Zero Sensitive Permissions:</strong> SubTrack <strong>never</strong> requests SMS, Contacts, Call Logs, Location, Camera, Microphone, or Bank account permissions.</li>
+            <li><strong>Internet Access:</strong> Used only when you optionally sign in, import from Gmail, upload a bank transaction CSV for parsing (Lifetime Premium), sync Lifetime Premium cloud backups, load brand icons, or purchase/restore Lifetime Premium via Google Play.</li>
+            <li><strong>User-Selected File Access (System Picker):</strong> When you choose to import a bank transaction CSV file (Lifetime Premium), SubTrack accesses only the specific file you select through Android’s system file picker—never your broader device storage or other files.</li>
+            <li><strong>Explicitly Zero Sensitive Permissions:</strong> SubTrack <strong>never</strong> requests SMS, Contacts, Call Logs, Location, Camera, Microphone, or direct bank account permissions.</li>
           </ul>
         </section>
 
@@ -176,7 +181,8 @@
             We apply layered security practices to protect both local and optional cloud-synced data:
           </p>
           <ul>
-            <li><strong>Encryption in Transit:</strong> All communication between the SubTrack app and our servers is encrypted over HTTPS.</li>
+            <li><strong>Encryption in Transit:</strong> All communication between the SubTrack app and our servers—including optional cloud sync and transient bank CSV uploads—is encrypted over HTTPS.</li>
+            <li><strong>Transient CSV Processing:</strong> Bank transaction CSV files uploaded for subscription detection are processed transiently and discarded after review rather than retained as raw statements on our servers.</li>
             <li><strong>Password Security:</strong> Account passwords are never stored in plain text; they are strongly salted and hashed.</li>
             <li><strong>Secure Sessions:</strong> Signed-in sessions use short-lived, revocable credentials.</li>
             <li><strong>Offline Local Reminders:</strong> Renewal reminders are scheduled directly on your phone without routing your personal subscription names through third-party notification brokers.</li>
@@ -190,7 +196,7 @@
           </p>
           <ul>
             <li><strong>CSV Export:</strong> Lifetime Premium users can export their complete subscription and payment history as a clean CSV file directly to their device’s Downloads folder at any time.</li>
-            <li><strong>Retention:</strong> We retain optional account and synced subscription data only while your account remains active. Local device data remains on your phone until you delete it or uninstall the app.</li>
+            <li><strong>Retention:</strong> We retain optional account and synced subscription data only while your account remains active. Uploaded bank transaction CSV files are processed transiently and discarded after review. Local device data remains on your phone until you delete it or uninstall the app.</li>
             <li><strong>In-App Account Deletion:</strong> You can permanently delete your SubTrack account and all associated cloud-synced records directly inside the app under <strong>Settings → Delete Account</strong>.</li>
             <li><strong>Email Deletion Requests:</strong> You may also request permanent account and cloud data deletion by emailing <a href="mailto:support@aurumlabs.tech">support@aurumlabs.tech</a> from your registered email address. Verified requests are processed promptly and permanently.</li>
           </ul>

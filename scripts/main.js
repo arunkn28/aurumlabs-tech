@@ -206,7 +206,7 @@
 })();
 
 /* --------------------------------------------------------------------------
-   Regional pricing — India ₹499 / Europe €14.99 / everywhere else $14.99
+   Regional pricing — India ₹799 / Europe €20.99 / everywhere else $18.99
    Detected on-device from timezone + browser locale (no network calls).
    -------------------------------------------------------------------------- */
 (function () {
@@ -241,6 +241,6 @@
     return 'OTHER';
   }
 
-  const PRICES = { IN: '₹499', EU: '€14.99', OTHER: '$14.99' };
+  const PRICES = { IN: '₹799', EU: '€20.99', OTHER: '$18.99' };
   el.textContent = PRICES[detectRegion()];
 })();

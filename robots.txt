@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /famvault/
+
+Sitemap: https://aurumlabs.tech/sitemap.xml
